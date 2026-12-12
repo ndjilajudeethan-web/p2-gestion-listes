@@ -1,0 +1,13 @@
+:root{
+    --couleur-fond: #faf9f7;
+    --couleur-texte: #17141f;
+    --couleur-bordure: #e3ded6;
+    --rayon: 12px;
+    --espaces: 1rem;
+    --police: system-ui, sans-serif;
+    --couleur-accent: #6d28d9;
+    --couleur-gris: #ddd6fe;
+    --couleur-erreur: #fef2f2;
+    --couleur-erreur-texte: #842029;
+    --couleur-erreur-bordure: #fecaca;
+}

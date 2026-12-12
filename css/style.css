@@ -1,0 +1,130 @@
+@import url("variables.css") layer(variables);
+@import url("utilitaires.css") layer(utilitaires);
+
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--police);
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+header,main,footer{
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: var(--espaces);
+}
+header{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--couleur-bordure);
+}
+header form{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+header input[type="text"]{
+    width: 100%;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+}
+a{
+    color: var(--couleur-accent);
+    text-decoration: none;
+}
+h1 {
+    font-size: 1.75rem;
+    margin-block: 0.5rem;
+}
+.liste__couleur {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+}
+.liste__elements ul{
+    list-style: none;
+    padding: 0;
+    display: grid;
+    margin: 0;
+    gap: 1rem;
+}
+.tuile {
+    margin-right: 0.75rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--rayon);
+    padding: 1rem;
+    background-color: var(--couleur-fond);
+}
+.tuile__titre {
+    font-size: 1.125rem;
+    margin: 0;
+}
+.tuile__etat {
+    display: inline-block;
+    padding: 0.25rem 0.625rem;
+    border-radius: 999px;
+    background-color: var(--couleur-gris);
+    font-size: 0.875rem;
+    color: #4c1d95;
+}
+.tuile__meta {
+    font-size: 0.875rem;
+    color: #52525b;
+}
+input[type="text"], select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 8px;
+    font-size: 1rem;
+    font: inherit;
+}
+button[type="submit"] {
+    background-color: var(--couleur-accent);
+    color: var(--couleur-fond);
+    border: none;
+    border-radius: 8px;
+    padding: 0.625rem 1.25rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+footer {
+    border-top: 1px solid var(--couleur-bordure);
+    margin-top: 2rem;
+    text-align: center;
+}
+.erreurs {
+    background-color: #fef2f2;
+    color: #842029;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+}
+a:focus, button:focus, input:focus, select:focus {
+    outline: 3px solid var(--couleur-accent);
+    outline-offset: 2px;
+}
+@media (min-width: 600px) {
+    .liste__elements ul{
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    h1 {
+        font-size: 2.25rem;
+    }
+}
